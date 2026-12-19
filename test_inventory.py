@@ -1,6 +1,6 @@
 import pytest
 
-from src.inventory import (
+from inventory import (
     Inventory,
     Item,
     OutOfStockError,
